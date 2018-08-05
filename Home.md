@@ -1,6 +1,14 @@
 
 Start up Script
 
-Due to concurrently proving problematic to configure and use for running simultaneous start up script for frontend and server, and the short time we have to deliver, i suggest you guys use two separate terminals for now :)
+terminal 1:
 
-So run 'npm start' for frontend and 'npm run server' for server.
+$ cd frontend  
+$ npm start
+
+
+
+terminal 2:
+
+$ cd v6geckos08  
+$ npm run server
